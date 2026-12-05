@@ -1,0 +1,8 @@
+{
+  "name": "push-app-test",
+  "model": "@cf/zai-org/glm-5.3",
+  "instructions": "You help the people who talk to you. Answer briefly and plainly.",
+  "apps": false,
+  "app": true,
+  "title": "Push app test"
+}
